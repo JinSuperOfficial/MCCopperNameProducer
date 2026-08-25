@@ -1,5 +1,5 @@
 # Minecraft Copper Name Producer\
-[English/[中文]((https://github.com/JinSuperOfficial/MCCopperNameProducer/tree/main/README.md))]
+[English/[中文](https://github.com/JinSuperOfficial/MCCopperNameProducer/blob/main/README.md)]
 
 ---
 > [!IMPORTANT]
